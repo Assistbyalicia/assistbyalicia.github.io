@@ -10,28 +10,37 @@ layout: base.njk
         <span class="hero-tag">{{ kicker }}</span>
         <h1 class="hero-title">{{ h1 | safe }}</h1>
         <p class="text-muted" style="margin-top: 1.25rem; max-width: 520px; line-height: 1.7;">{{ sub }}</p>
-        <p class="text-muted" style="margin-top: 0.75rem; max-width: 520px; font-size: 0.92rem;">{{ pour_toi }}</p>
-
-        {% if apercu %}
-        <img src="/images/{{ apercu }}" alt="{{ apercu_alt }}" loading="lazy" style="margin-top: 1.5rem; width: 100%; max-width: 520px; border-radius: 12px; border: 1px solid rgba(255,255,255,.15);">
-        {% endif %}
+        <p class="text-muted" style="margin-top: 0.75rem; max-width: 520px; font-size: 0.88rem;">{{ pour_toi }}</p>
 
         <ul class="benefits">
           {% for b in benefices %}
           <li>
             <span class="benefit-num">{{ loop.index }}</span>
-            <div><p>{{ b }}</p></div>
+            <div>
+              <strong>{{ b.titre }}</strong>
+              <p>{{ b.texte }}</p>
+            </div>
           </li>
           {% endfor %}
         </ul>
       </div>
 
       <!-- COLONNE DROITE : FORMULAIRE -->
-      <div class="form-card" id="inscription">
+      <div class="form-card">
         <span class="form-label">Gratuit</span>
         <h2>{{ form_titre }}</h2>
         <div class="form-divider"></div>
-        <p class="text-muted" style="font-size: 0.9rem; margin-bottom: 1.25rem;">Entre ton email : le lien d'accès arrive dans ta boîte.</p>
+        <p class="text-muted" style="font-size: 0.9rem; margin-bottom: 1.25rem;">
+          Remplis le formulaire ci-dessous et reçois directement le lien d'accès dans ta boîte mail.
+        </p>
+
+        {% if apercu %}
+        <div class="form-preview">
+          <span class="form-preview-label">Aperçu du freebie</span>
+          <img src="/images/{{ apercu }}" alt="{{ apercu_alt }}" width="560" loading="lazy" decoding="async" />
+        </div>
+        {% endif %}
+
         {% include "freebie-form.njk" %}
       </div>
 
