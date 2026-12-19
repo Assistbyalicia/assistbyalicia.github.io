@@ -1660,3 +1660,8 @@ footer span { white-space: nowrap; }
   line-height: 1.65;
   color: #bbb;
 }
+/* Cartes des freebies (bénéfices) */
+.freebie-cards { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 2.5rem; }
+.freebie-card { flex: 1 1 200px; background: #1a1a1a; border-left: 3px solid var(--coral); border-radius: 12px; padding: 1.25rem; }
+.freebie-card strong { display: block; margin-bottom: 0.4rem; }
+.freebie-card p { margin: 0; font-size: 0.92rem; color: rgba(255,255,255,0.7); }
