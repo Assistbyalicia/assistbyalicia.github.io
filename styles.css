@@ -1673,3 +1673,5 @@ footer span { white-space: nowrap; }
 .freebie-split .freebie-cards { flex-direction: column; flex-wrap: nowrap; margin-bottom: 0; }
 .freebie-split .freebie-card { flex: 0 0 auto; }
 .freebie-form-wide { max-width: 760px; margin: 0 auto; }
+.freebie-form-head { max-width: 1000px; margin: 0 auto 2rem; }
+.freebie-form-head .form-divider { margin-left: 0; }
