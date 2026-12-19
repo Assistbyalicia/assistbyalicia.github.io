@@ -8,12 +8,9 @@ layout: base.njk
       <!-- COLONNE GAUCHE -->
       <div class="hero-left">
         <span class="hero-tag">{{ kicker }}</span>
-        <h1 class="hero-title">{{ h1 }}</h1>
+        <h1 class="hero-title">{{ h1 | safe }}</h1>
         <p class="text-muted" style="margin-top: 1.25rem; max-width: 520px; line-height: 1.7;">{{ sub }}</p>
-        <p style="margin-top: 1.5rem; max-width: 520px;"><strong>{{ pour_toi }}</strong></p>
-
-        <h2 style="margin-top: 2rem;">{{ h2 }}</h2>
-        <p>{{ intro }}</p>
+        <p class="text-muted" style="margin-top: 0.75rem; max-width: 520px; font-size: 0.92rem;">{{ pour_toi }}</p>
 
         <ul class="benefits">
           {% for b in benefices %}
@@ -23,20 +20,6 @@ layout: base.njk
           </li>
           {% endfor %}
         </ul>
-
-        <h2 style="margin-top: 2rem;">Ce que tu trouves dedans</h2>
-        <ul>
-          {% for c in contenu %}<li>{{ c }}</li>{% endfor %}
-        </ul>
-
-        <h2 style="margin-top: 2rem;">Questions fréquentes</h2>
-        {% for f in faq %}
-        <details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
-        {% endfor %}
-
-        <h2 style="margin-top: 2rem;">Qui je suis</h2>
-        <p>Je suis Alicia Chouquet, bras droit freelance en Notion et no-code. J'accompagne à distance des entrepreneurs et freelances partout en France, depuis Sotteville-lès-Rouen.</p>
-        <p class="text-muted" style="font-size: 0.9rem;">Une autre question ? Écris-moi à <a href="mailto:contact@assistbyalicia.fr">contact@assistbyalicia.fr</a>, je te réponds moi-même.</p>
       </div>
 
       <!-- COLONNE DROITE : FORMULAIRE -->
@@ -49,5 +32,36 @@ layout: base.njk
       </div>
 
     </div><!-- /hero-split -->
+
+    <!-- CONTENU PLEINE LARGEUR -->
+    <section aria-label="Ce que tu trouves dans le freebie" style="margin-top: 4rem; padding-top: 3rem; border-top: 1px solid rgba(0,0,0,0.08);">
+      <h2 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 0.4rem;">{{ h2 }}</h2>
+      <p class="text-muted" style="max-width: 640px;">{{ intro }}</p>
+      <h3 style="font-size: 1.05rem; font-weight: 700; margin-top: 1.5rem;">Ce que tu trouves dedans</h3>
+      <ul style="max-width: 640px;">
+        {% for c in contenu %}<li>{{ c }}</li>{% endfor %}
+      </ul>
+    </section>
+
+    <!-- FAQ PLEINE LARGEUR -->
+    <section aria-label="Questions fréquentes" style="margin-top: 3rem; padding-top: 3rem; border-top: 1px solid rgba(0,0,0,0.08); text-align: center;">
+      <h2 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 0.4rem;">Questions fréquentes</h2>
+      <div class="faq-grid" style="text-align: left;">
+        {% for f in faq %}
+        <details class="faq-item">
+          <summary>{{ f.q }}</summary>
+          <p>{{ f.a }}</p>
+        </details>
+        {% endfor %}
+      </div>
+    </section>
+
+    <!-- QUI JE SUIS -->
+    <section aria-label="Qui je suis" style="margin-top: 3rem; padding-top: 3rem; border-top: 1px solid rgba(0,0,0,0.08); max-width: 640px;">
+      <h2 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 0.4rem;">Qui je suis</h2>
+      <p>Je suis Alicia Chouquet, bras droit freelance en Notion et no-code. J'accompagne à distance des entrepreneurs et freelances partout en France, depuis Sotteville-lès-Rouen.</p>
+      <p class="text-muted" style="font-size: 0.9rem;">Une autre question ? Écris-moi à <a href="mailto:contact@assistbyalicia.fr">contact@assistbyalicia.fr</a>, je te réponds moi-même.</p>
+    </section>
+
   </div><!-- /container -->
 </main>
