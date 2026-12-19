@@ -179,4 +179,24 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://assistbyalicia.fr/carte-de-mes-outils.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://assistbyalicia.fr/guide-vider-sa-tete.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://assistbyalicia.fr/checklist-de-rentree.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://assistbyalicia.fr/suivi-de-devis.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://assistbyalicia.fr/tableau-de-bord-quotidien.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
 </urlset>

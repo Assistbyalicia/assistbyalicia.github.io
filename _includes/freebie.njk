@@ -1,0 +1,53 @@
+---
+layout: base.njk
+---
+<main class="hero-wrap">
+  <div class="container">
+    <div class="hero-split">
+
+      <!-- COLONNE GAUCHE -->
+      <div class="hero-left">
+        <span class="hero-tag">{{ kicker }}</span>
+        <h1 class="hero-title">{{ h1 }}</h1>
+        <p class="text-muted" style="margin-top: 1.25rem; max-width: 520px; line-height: 1.7;">{{ sub }}</p>
+        <p style="margin-top: 1.5rem; max-width: 520px;"><strong>{{ pour_toi }}</strong></p>
+
+        <h2 style="margin-top: 2rem;">{{ h2 }}</h2>
+        <p>{{ intro }}</p>
+
+        <ul class="benefits">
+          {% for b in benefices %}
+          <li>
+            <span class="benefit-num">{{ loop.index }}</span>
+            <div><p>{{ b }}</p></div>
+          </li>
+          {% endfor %}
+        </ul>
+
+        <h2 style="margin-top: 2rem;">Ce que tu trouves dedans</h2>
+        <ul>
+          {% for c in contenu %}<li>{{ c }}</li>{% endfor %}
+        </ul>
+
+        <h2 style="margin-top: 2rem;">Questions fréquentes</h2>
+        {% for f in faq %}
+        <details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+        {% endfor %}
+
+        <h2 style="margin-top: 2rem;">Qui je suis</h2>
+        <p>Je suis Alicia Chouquet, bras droit freelance en Notion et no-code. J'accompagne à distance des entrepreneurs et freelances partout en France, depuis Sotteville-lès-Rouen.</p>
+        <p class="text-muted" style="font-size: 0.9rem;">Une autre question ? Écris-moi à <a href="mailto:contact@assistbyalicia.fr">contact@assistbyalicia.fr</a>, je te réponds moi-même.</p>
+      </div>
+
+      <!-- COLONNE DROITE : FORMULAIRE -->
+      <div class="form-card" id="inscription">
+        <span class="form-label">Gratuit</span>
+        <h2>{{ form_titre }}</h2>
+        <div class="form-divider"></div>
+        <p class="text-muted" style="font-size: 0.9rem; margin-bottom: 1.25rem;">Entre ton email : le lien d'accès arrive dans ta boîte.</p>
+        {% include "freebie-form.njk" %}
+      </div>
+
+    </div><!-- /hero-split -->
+  </div><!-- /container -->
+</main>
