@@ -1669,5 +1669,7 @@ footer span { white-space: nowrap; }
 /* Page freebie en deux colonnes : texte + aperçu | formulaire */
 .freebie-split { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: start; }
 .freebie-split-col { min-width: 0; }
-.freebie-preview-col { margin-top: 1.5rem; }
 @media (max-width: 760px) { .freebie-split { grid-template-columns: 1fr; } }
+.freebie-split .freebie-cards { flex-direction: column; flex-wrap: nowrap; margin-bottom: 0; }
+.freebie-split .freebie-card { flex: 0 0 auto; }
+.freebie-form-wide { max-width: 760px; margin: 0 auto; }
