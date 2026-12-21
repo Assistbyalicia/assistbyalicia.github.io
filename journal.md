@@ -13,3 +13,4 @@
 | 2026-12-21 | fiche-process-gratuite.html | Page reprise de zéro sur la structure de la page audit de temps (héros, cartes, panneau, contenu, qui je suis) ; FAQ à écrire | Demande d’Alicia | à vérifier (PR non fusionnée) |
 | 2026-12-21 | fiche-process-gratuite.html | Page refaite sur la structure exacte de la page audit de temps (héros avec aperçu, trois étapes, contenu, formulaire centré, date, qui je suis) ; FAQ et chiffres absents, à fournir | Demande d’Alicia | à vérifier (PR non fusionnée) |
 | 2026-12-21 | fiche-process-gratuite.html | En bref (0 €, 10 min), FAQ (4 questions) et contact centré ajoutés | Chiffres et réponses donnés par Alicia | à vérifier (PR non fusionnée) |
+| 2026-12-21 | fiche-process-gratuite.html | Appel final « Pour aller plus loin » ajouté (comme la page audit) | Demande d’Alicia | à vérifier (PR non fusionnée) |
