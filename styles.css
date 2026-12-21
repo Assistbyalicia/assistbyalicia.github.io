@@ -1712,3 +1712,11 @@ footer span { white-space: nowrap; }
 .freebie-panel .form-card > .form-label, .freebie-panel .form-card > h2, .freebie-panel .form-card > p { text-align: center; }
 .freebie-panel .form-card > .form-divider { margin-left: auto; margin-right: auto; }
 .freebie-panel .form-card > .form-divider { margin: 0.75rem auto; }
+
+/* Page freebie : bandeau de chiffres et bloc « Qui je suis » */
+.freebie-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.freebie-about { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem; align-items: center; }
+@media (max-width: 760px) {
+  .freebie-stats { grid-template-columns: 1fr; }
+  .freebie-about { grid-template-columns: 1fr; }
+}
