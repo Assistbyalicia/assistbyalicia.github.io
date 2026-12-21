@@ -1696,3 +1696,8 @@ footer span { white-space: nowrap; }
 .freebie-panel .form-preview { margin-bottom: 0; justify-content: center; }
 .freebie-panel .form-preview img { height: auto; object-fit: contain; }
 .freebie-panel .form-card { background: none; border: 0; padding: 0; }
+/* Panneau audit : sans filet corail, texte centré, colonnes centrées verticalement */
+.freebie-panel { border-left: 1px solid rgba(255,255,255,0.08); }
+.freebie-panel .freebie-form-head,
+.freebie-panel .freebie-form-head p { text-align: center; }
+.freebie-panel .freebie-split { align-items: center; }
