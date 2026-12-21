@@ -1,27 +1,75 @@
 ---
-layout: freebie.njk
+layout: base.njk
 title: "Fiche de process gratuite | Assist by Alicia"
 description: "Une fiche gratuite pour documenter tes process et repérer ce qui peut être automatisé. Reçois-la par email."
 permalink: /fiche-process-gratuite.html
-kicker: "Freebie gratuit · Process"
-h1: 'Ta fiche de <span style="color: var(--coral);">process</span>'
-sub: "Entre ton email pour recevoir gratuitement la fiche de process. Tu documentes tes process pour les voir clairement, puis tu repères ce qui peut être automatisé."
-pour_toi: "Pour toi qui fais toujours les mêmes choses à la main et qui veux enfin les poser une fois pour toutes."
-intro: "Tu décris chaque process étape par étape, puis tu repères ce qui peut être automatisé."
-benefices:
-  - titre: "Une fiche prête à remplir"
-    texte: "Tu décris tes process étape par étape, sans partir d'une page blanche."
-  - titre: "Un repérage clair"
-    texte: "Tu vois quelles étapes se répètent et peuvent être automatisées."
-  - titre: "Un point de départ"
-    texte: "Tu sais par quelle étape commencer."
-contenu:
-  - "La fiche de process à dupliquer"
-  - "Des étapes à remplir une par une, sans partir d'une page blanche"
-  - "Un repérage clair de ce qui se répète et peut être automatisé"
 sender_form_id: "7ea36d494ffcfed1jOB"
-apercu: "fiche-process-apercu.png"
-apercu_alt: "Aperçu de la fiche de process Notion"
-form_titre: "Reçois la fiche"
-maj: "21 décembre 2026"
 ---
+
+<main class="hero-wrap">
+  <div class="container" style="max-width: 1000px;">
+
+    <!-- 1. HÉRO -->
+    <section aria-label="Présentation" class="freebie-hero">
+      <span class="hero-tag">Freebie gratuit · Process</span>
+      <h1 class="hero-title freebie-h1">Ta fiche de <span class="coral">process</span></h1>
+      <p class="text-muted freebie-sub">Entre ton email pour recevoir gratuitement la fiche de process. Tu documentes tes process pour les voir clairement, puis tu repères ce qui peut être automatisé.</p>
+      <p class="text-muted freebie-pour-toi">Pour toi qui fais toujours les mêmes choses à la main et qui veux enfin les poser une fois pour toutes.</p>
+    </section>
+
+    <!-- 2. BÉNÉFICES -->
+    <div class="freebie-cards">
+      <div class="freebie-card"><strong>Une fiche prête à remplir</strong><p>Tu décris tes process étape par étape, sans partir d'une page blanche.</p></div>
+      <div class="freebie-card"><strong>Un repérage clair</strong><p>Tu vois quelles étapes se répètent et peuvent être automatisées.</p></div>
+      <div class="freebie-card"><strong>Un point de départ</strong><p>Tu sais par quelle étape commencer.</p></div>
+    </div>
+
+    <!-- 3. FORMULAIRE -->
+    <section id="formulaire" class="freebie-panel" aria-label="Recevoir la fiche">
+      <div class="freebie-form-head">
+        <span class="form-label">Gratuit</span>
+        <h2>Reçois la fiche</h2>
+        <div class="form-divider"></div>
+        <p class="text-muted">Remplis le formulaire ci-dessous et reçois directement la fiche dans ta boîte mail.</p>
+      </div>
+      <div class="freebie-split">
+        <div class="freebie-split-col">
+          <div class="form-preview">
+            <span class="form-preview-label">Aperçu de la fiche</span>
+            <img src="/images/fiche-process-apercu.png" alt="Aperçu de la fiche de process Notion" width="560" loading="lazy" decoding="async" />
+          </div>
+        </div>
+        <div class="freebie-split-col">
+          <div class="form-card">
+            {% include "freebie-form.njk" %}
+          </div>
+        </div>
+      </div>
+      <div style="width: 100%; text-align: center; margin-top: 1.5rem;"><p class="freebie-updated" style="display: block; width: 100%; max-width: none; margin: 0 auto; text-align: center;">Mis à jour en <time datetime="2026-12-21">21 décembre 2026</time></p></div>
+    </section>
+
+    <!-- 4. CE QUE TU TROUVES DEDANS -->
+    <section aria-label="Ce que tu trouves dans le freebie" class="freebie-section">
+      <h2 class="freebie-h2">Ce que tu <span class="coral">trouves dedans</span></h2>
+      <p class="text-muted freebie-intro-text">Tu décris chaque process étape par étape, puis tu repères ce qui peut être automatisé.</p>
+      <ul class="freebie-list">
+        <li>La fiche de process à dupliquer</li>
+        <li>Des étapes à remplir une par une, sans partir d'une page blanche</li>
+        <li>Un repérage clair de ce qui se répète et peut être automatisé</li>
+      </ul>
+    </section>
+
+    <!-- 5. CONTACT -->
+    <p class="text-muted freebie-contact">Une autre question ? Écris-moi à <a href="mailto:contact@assistbyalicia.fr">contact@assistbyalicia.fr</a>, je te réponds moi-même.</p>
+
+    <!-- 6. QUI JE SUIS -->
+    <section aria-label="Qui je suis" class="freebie-about freebie-section">
+      <img src="/portrait-alicia.jpg" alt="Alicia Chouquet" width="260" height="260" loading="lazy" decoding="async" class="freebie-portrait" />
+      <div>
+        <h2 class="freebie-h2 freebie-h2-left">Qui je <span class="coral">suis</span></h2>
+        <p>Je suis Alicia Chouquet, bras droit freelance en Notion et no-code. J'accompagne à distance des entrepreneurs et freelances partout en France, depuis Sotteville-lès-Rouen.</p>
+      </div>
+    </section>
+
+  </div><!-- /container -->
+</main>
