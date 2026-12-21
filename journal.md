@@ -8,3 +8,4 @@
 | 2026-12-21 | 5 freebies et fiche-process-gratuite.html | Modèle audit de temps appliqué : cartes, panneau encadré (aperçu | formulaire), liste en cartes | Modèle validé par Alicia | à vérifier (PR non fusionnée) |
 | 2026-12-21 | audit-de-temps.html | Centrage de « Une autre question ? » et de « Mis à jour en 21 décembre 2026 » | Demande d'Alicia : page audit finalisée comme modèle | à vérifier (PR non fusionnée) |
 | 2026-12-21 | audit-de-temps.html | « Mis à jour en 21 décembre 2026 » centré dans un bloc pleine largeur (toujours à gauche sur la version précédente) | Retour d'Alicia | à vérifier (PR non fusionnée) |
+| 2026-12-21 | sauvegardes/audit-de-temps-2026-12-21.njk | Ancienne page audit de temps supprimée (restaurable depuis l’historique git, commit 00c23ea) | Demande d’Alicia | fait |
