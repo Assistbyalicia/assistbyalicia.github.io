@@ -5,3 +5,4 @@
 | 2026-12-19 | fiche-process-gratuite.html | Formulaire MailerLite remplacé par le formulaire Sender intégré (Freebie - Fiche de process), script Sender ajouté | Migration vers Sender | à vérifier |
 | 2026-12-19 | audit-de-temps.html | Formulaire MailerLite remplacé par le formulaire Sender intégré (Freebie - Audit de temps), script Sender ajouté | Migration vers Sender | à vérifier |
 | 2026-12-19 | freebies (5 pages) et fiche-process-gratuite.html | Mise en page en cartes des bénéfices, formulaire centré dessous ; guide-vider-sa-tete : « environ 20 minutes » retiré ; suivi-de-devis : « J+7 puis J+14 » remplacé | Alignement sur audit de temps ; chiffres absents de faits.md | à vérifier (PR non fusionnée) |
+| 2026-12-21 | 5 freebies et fiche-process-gratuite.html | Modèle audit de temps appliqué : cartes, panneau encadré (aperçu | formulaire), liste en cartes | Modèle validé par Alicia | à vérifier (PR non fusionnée) |
