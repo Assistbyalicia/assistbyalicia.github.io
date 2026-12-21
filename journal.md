@@ -14,3 +14,4 @@
 | 2026-12-21 | fiche-process-gratuite.html | Page refaite sur la structure exacte de la page audit de temps (héros avec aperçu, trois étapes, contenu, formulaire centré, date, qui je suis) ; FAQ et chiffres absents, à fournir | Demande d’Alicia | à vérifier (PR non fusionnée) |
 | 2026-12-21 | fiche-process-gratuite.html | En bref (0 €, 10 min), FAQ (4 questions) et contact centré ajoutés | Chiffres et réponses donnés par Alicia | à vérifier (PR non fusionnée) |
 | 2026-12-21 | fiche-process-gratuite.html | Appel final « Pour aller plus loin » ajouté (comme la page audit) | Demande d’Alicia | à vérifier (PR non fusionnée) |
+| 2026-12-21 | guide-vider-sa-tete.html | Page reprise sur le modèle (héros avec aperçu, en bref 0 € et 1 action, trois étapes, contenu, formulaire, FAQ existante, qui je suis, appel final Notion) ; « environ 20 minutes » non publié (à confirmer) | Demande d’Alicia | à vérifier (PR non fusionnée) |
