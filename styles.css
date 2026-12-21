@@ -1729,3 +1729,11 @@ footer span { white-space: nowrap; }
 .freebie-h2-left { text-align: left; font-size: 1.5rem; margin-bottom: 0.75rem; }
 .freebie-portrait { width: 100%; max-width: 260px; border-radius: 20px; display: block; margin: 0 auto; }
 @media (max-width: 760px) { .freebie-about { grid-template-columns: 1fr; } }
+
+/* Fiche process (modèle audit de temps) */
+.freebie-steps { list-style: none; padding: 0; margin: 0 auto; display: grid; gap: 1rem; max-width: 760px; text-align: left; }
+.freebie-steps li { display: grid; grid-template-columns: 4rem 1fr; gap: 1rem; align-items: start; background: #1a1a1a; border-radius: 14px; padding: 1.25rem; }
+.freebie-step-num { font-size: 2rem; font-weight: 800; color: var(--coral); font-family: var(--font-display); }
+.freebie-steps strong { display: block; margin-bottom: 0.25rem; }
+.freebie-steps .text-muted { font-size: 0.92rem; }
+.freebie-form-card { max-width: 480px; margin: 0 auto; text-align: left; }
