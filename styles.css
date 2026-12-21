@@ -1701,3 +1701,7 @@ footer span { white-space: nowrap; }
 .freebie-panel .freebie-form-head,
 .freebie-panel .freebie-form-head p { text-align: center; }
 .freebie-panel .freebie-split { align-items: center; }
+
+/* Audit de temps : texte d'introduction centré, bloc du formulaire centré */
+.freebie-intro > h2, .freebie-intro > p { text-align: center; margin-left: auto; margin-right: auto; max-width: 640px; }
+.freebie-panel .freebie-form-head > p { text-align: center; margin-left: auto; margin-right: auto; max-width: 560px; }
