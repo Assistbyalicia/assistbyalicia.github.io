@@ -1688,3 +1688,11 @@ footer span { white-space: nowrap; }
   .freebie-panel .freebie-split { grid-template-columns: 1fr; }
   .freebie-list { grid-template-columns: 1fr; }
 }
+/* Panneau audit : une seule cadre autour du formulaire, colonnes de même hauteur */
+.freebie-panel .freebie-split { align-items: stretch; }
+.freebie-panel .freebie-split-col:first-child { display: flex; flex-direction: column; }
+.freebie-panel .freebie-split-col:first-child .freebie-preview-col,
+.freebie-panel .freebie-split-col:first-child .form-preview { flex: 1; display: flex; flex-direction: column; }
+.freebie-panel .form-preview { margin-bottom: 0; justify-content: center; }
+.freebie-panel .form-preview img { height: auto; object-fit: contain; }
+.freebie-panel .form-card { background: none; border: 0; padding: 0; }
