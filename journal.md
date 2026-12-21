@@ -19,3 +19,4 @@
 | 2026-12-21 | guide-vider-sa-tete.html | Appel final sur la même mise en page que les autres freebies (un bouton vers l’article, appel gratuit en secours) | Demande d’Alicia | à vérifier (PR non fusionnée) |
 | 2026-12-21 | guide-vider-sa-tete.html | Appel final : trois articles des ressources, appel gratuit en secours (pas d’offres) | Demande d’Alicia | à vérifier (PR non fusionnée) |
 | 2026-12-21 | guide-vider-sa-tete.html | Appel final repris sur la mise en page de la capture (titre, phrase avec lien article et appel gratuit, bouton « Lire l'article ») | Demande d'Alicia | à vérifier (PR 92 non fusionnée) |
+| 2026-12-21 | guide-vider-sa-tete.html | Bouton de fin de page en ancre vers le formulaire (#formulaire), libellé « Je reçois le guide » | Demande d'Alicia | à vérifier (PR non fusionnée) |
