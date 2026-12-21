@@ -16,4 +16,5 @@
 | 2026-12-21 | fiche-process-gratuite.html | Appel final « Pour aller plus loin » ajouté (comme la page audit) | Demande d’Alicia | à vérifier (PR non fusionnée) |
 | 2026-12-21 | guide-vider-sa-tete.html | Page reprise sur le modèle (héros avec aperçu, en bref 0 € et 1 action, trois étapes, contenu, formulaire, FAQ existante, qui je suis, appel final Notion) ; « environ 20 minutes » non publié (à confirmer) | Demande d’Alicia | à vérifier (PR non fusionnée) |
 | 2026-12-21 | guide-vider-sa-tete.html | En bref : 20 min (au lieu de 1 action) ; réponses FAQ précisées | Demande d’Alicia | à vérifier (PR non fusionnée) |
+| 2026-12-21 | guide-vider-sa-tete.html | Appel final sur la même mise en page que les autres freebies (un bouton vers l’article, appel gratuit en secours) | Demande d’Alicia | à vérifier (PR non fusionnée) |
 | 2026-12-21 | guide-vider-sa-tete.html | Appel final : trois articles des ressources, appel gratuit en secours (pas d’offres) | Demande d’Alicia | à vérifier (PR non fusionnée) |
