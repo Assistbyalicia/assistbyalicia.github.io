@@ -199,4 +199,8 @@
     <loc>https://assistbyalicia.fr/tableau-de-bord-quotidien.html</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
+  <url>
+    <loc>https://assistbyalicia.fr/gratuit.html</loc>
+    <priority>0.8</priority>
+  </url>
 </urlset>
