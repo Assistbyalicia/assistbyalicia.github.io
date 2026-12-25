@@ -203,4 +203,16 @@
     <loc>https://assistbyalicia.fr/gratuit.html</loc>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://assistbyalicia.fr/compta-sous-controle.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://assistbyalicia.fr/fiche-process-gratuite.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://assistbyalicia.fr/garde-delegue-automatise.html</loc>
+    <priority>0.7</priority>
+  </url>
 </urlset>
